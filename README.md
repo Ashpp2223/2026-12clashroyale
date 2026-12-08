@@ -2,9 +2,9 @@
 
 这是 2026-12-08 在荣耀平板 9（Android 14、ARM64）实战验证的组合 APK：游戏本体加外层记牌器。记牌器可在不输入卡密的情况下显示对手出牌、牌序、卡牌图标和圣水；原包已有“对手已提交的出牌”幽灵预告，本构建只为它增加显示开关。长按记牌浮层，在“地图落点”菜单中切换“幽灵透视”；默认开启，选择会保存。
 
-**[下载 ARM APK（Release）](https://github.com/Ashpp2223/2026-12clashroyale/releases/tag/v3.2-38.6.3-arm-2026-12-08)**
+**[下载 ARM APK（Release）](https://github.com/Ashpp2223/2026-12clashroyale/releases/download/v3.2-38.6.3-arm-2026-12-08/crtracker-v3.2-cr38.6.3-arm.apk)**
 
-文件：`记牌预判V3.2-38.6.3-免卡密-幽灵开关.apk`，1,548,212,072 字节
+文件：`crtracker-v3.2-cr38.6.3-arm.apk`，1,548,212,072 字节
 
 SHA-256：`fa24e6c5aa5b0530a69b31084b144b24fbc389e692f6982020e4d4e721964967`
 
